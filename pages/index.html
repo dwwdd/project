@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Универсальный шаблон</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #4CAF50;
+      color: white;
+    }
+
+    button:hover {
+      background: #43a047;
+    }
+
+    .box {
+      margin-top: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Мой сайт</h1>
+  <p>Универсальный HTML + CSS + JS</p>
+</header>
+
+<main>
+  <button onclick="sayHello()">Нажми меня</button>
+
+  <div class="box" id="result">
+    Результат появится здесь
+  </div>
+</main>
+
+<script>
+  function sayHello() {
+    document.getElementById("result").innerText =
+      "🎉 Всё работает! JavaScript подключён.";
+  }
+</script>
+
+</body>
+</html>
